@@ -2,6 +2,10 @@
 
 [**Descargar la última versión de Brío 2.0 Beta (APK)**](https://github.com/blockrider86-creator/brio-2-releases/releases/latest/download/Brio2.apk)
 
+[**Descarga alternativa de la beta 3 para Android**](https://raw.githubusercontent.com/blockrider86-creator/brio-2-releases/main/Brio2-beta3.apk) · 9,56 MB
+
+Si la descarga no comienza en el navegador de una aplicación, abre el enlace en Chrome. Si Android te ofrece abrir o guardar el archivo, elige descargarlo y ábrelo desde Descargas.
+
 [Consultar versiones y novedades](https://github.com/blockrider86-creator/brio-2-releases/releases)
 
 ## Cómo actualizar
